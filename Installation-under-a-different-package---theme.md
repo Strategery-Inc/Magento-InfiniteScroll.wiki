@@ -1,0 +1,11 @@
+If you copy the 'infinitescroll' folder on your webroot, the files will end up under the default theme. The first thing you should do is move them to the package/theme you're using, just to be sure they'll be loaded.
+
+Browse the repository to see where the files are located. Those that are inside the 'app/design/frontend/default/default' should be moved to your package/theme: 'app/design/frontend/**package**/**theme**'.
+
+Then visit the following url: http://www.yourwebsite.com/infinitescroll/js and make sure there's some Javascript being printed. If you get a 404 then the module is not loaded properly. If its blank or you get an exception then the module probably has trouble finding the layout or template files.
+
+Once the URL above returns javascript, visit a page in your catalog and view its source. Make sure you can find the following string within the source: "infinitescroll/js" - it should exist as part of the URL for a SCRIPT tag. If you can't find it then you have a compatibility problem with the layout file (which in the repository is located at app/design/frontend/default/default/layout/strategery-infinitescroll.xml).
+
+If the string exists however then the plugin is loaded and configured properly.
+
+Finally, once you know the plugin is being loaded, you will have to adjust the options under System -> Configuration -> Catalog -> Infinite Scroll in order to configure InfiniteScroll options properly. For more information on how to configure the options follow this link: http://www.infinite-scroll.com/infinite-scroll-jquery-plugin/
