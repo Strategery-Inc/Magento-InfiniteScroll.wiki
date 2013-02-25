@@ -10,4 +10,15 @@ The first thing you should do is move them to the package/theme you're using, ju
 
 4. If the string exists however then the plugin is loaded and configured properly.
 
-5. Finally, once you know the plugin is being loaded, you will have to adjust the options under System -> Configuration -> Catalog -> Infinite Scroll in order to configure InfiniteScroll options properly. For more information on how to configure the options follow this link: http://www.infinite-scroll.com/infinite-scroll-jquery-plugin/
+5. Finally, once you know the plugin is being loaded, you will have to adjust the options under System -> Configuration -> Catalog -> Infinite Scroll in order to configure InfiniteScroll options properly.  
+You will find two types of selectors. The first one is the container, by default called "category-products", which "contains" all the items.
+![category-products](http://imageshack.us/a/img713/4937/screenshotfrom201302251.png)
+
+Then you will find another selector called "" which is the item selector.
+![item](http://imageshack.us/a/img252/4937/screenshotfrom201302251.png)
+
+This two selectors are the ones you must enter in the Infinite Scroll configuration under Content and Items.
+
+You can get the code by doing a second click on the screen and picking "Inspect element" in any modern browser.
+
+For more information on how to configure the options follow this link: http://www.infinite-scroll.com/infinite-scroll-jquery-plugin/
