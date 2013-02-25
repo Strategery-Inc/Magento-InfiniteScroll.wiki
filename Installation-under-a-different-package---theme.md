@@ -20,7 +20,7 @@ Then you will find another selector called "products-grid" which is the item sel
 This two selectors are the ones you must enter in the Infinite Scroll configuration under Content and Items.
 
 Next: 
-![next](http://img40.imageshack.us/img40/4937/screenshotfrom201302251.png)
+![next](http://img690.imageshack.us/img690/4937/screenshotfrom201302251.png)
 
 You can get the code by doing a second click on the screen and picking "Inspect element" in any modern browser.
 
