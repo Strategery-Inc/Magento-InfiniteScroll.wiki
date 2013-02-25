@@ -19,6 +19,13 @@ Then you will find another selector called "products-grid" which is the item sel
 
 This two selectors are the ones you must enter in the Infinite Scroll configuration under Content and Items.
 
+Next: 
+![next](http://img40.imageshack.us/img40/4937/screenshotfrom201302251.png)
+
 You can get the code by doing a second click on the screen and picking "Inspect element" in any modern browser.
+
+For this extension to work with any theme, the theme must have a container div, like category-products and also a item div like products-grid.
+
+Also the theme must have the pager active, otherwise the extension wont work because of the lack of some selectors.
 
 For more information on how to configure the options follow this link: http://www.infinite-scroll.com/infinite-scroll-jquery-plugin/
