@@ -14,7 +14,7 @@ The first thing you should do is move them to the package/theme you're using, ju
 You will find two types of selectors. The first one is the container, by default called "category-products", which "contains" all the items.
 ![category-products](http://imageshack.us/a/img713/4937/screenshotfrom201302251.png)
 
-Then you will find another selector called "" which is the item selector.
+Then you will find another selector called "products-grid" which is the item selector.
 ![item](http://imageshack.us/a/img252/4937/screenshotfrom201302251.png)
 
 This two selectors are the ones you must enter in the Infinite Scroll configuration under Content and Items.
