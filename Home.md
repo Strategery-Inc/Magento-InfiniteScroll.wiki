@@ -5,6 +5,8 @@ Welcome to the Magento-InfiniteScroll wiki!
 
 * [Continues loading pages and never shows Done Text](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Continues-loading-pages-and-never-shows-Done-Text)
 
+* [InfiniteScroll is loading always the same page](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/InfiniteScroll-is-loading-always-the-same-page)
+
 
 ## Does Your Website Use This Extension?
 Add it to the [[Website List]]!
