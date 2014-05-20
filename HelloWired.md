@@ -1,3 +1,5 @@
+NOTE: This article is not relevant as of Magento InfiniteScroll version 3 - jQuery is now loaded automatically, only if needed.
+
 **Theme Name:** HelloWired  
 **Theme URL:** http://www.hellothemes.com/themes/hellowired/  
 
