@@ -7,6 +7,8 @@ Welcome to the Magento-InfiniteScroll wiki!
 
 * [InfiniteScroll is loading always the same page](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/InfiniteScroll-is-loading-always-the-same-page)
 
+* [Functionality Missing After Loading Next Page of Results](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Functionality-Issues-After-Loading-Next-Page)
+
 
 ## Does Your Website Use This Extension?
 Add it to the [[Website List]]!
