@@ -1,6 +1,8 @@
 Welcome to the Magento-InfiniteScroll wiki!
 
 ## Common Issues
+* [Extension Conflicts](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Conflicting-Extensions)
+
 * [404 on Admin Page](https://github.com/Strategery-Inc/Magento-InfiniteScroll/issues/12#issuecomment-21700437)
 
 * [Continues loading pages and never shows Done Text](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Continues-loading-pages-and-never-shows-Done-Text)
