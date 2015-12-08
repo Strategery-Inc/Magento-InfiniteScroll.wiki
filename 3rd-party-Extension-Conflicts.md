@@ -3,4 +3,5 @@ This is list of extensions that are known to create conflicts with InfiniteScrol
 * Most layered-navigation extensions that use AJAX, including: 
     * [Magehouse free AJAX Layered Navigation & Toolbar with Price Slider 2.2.0]( http://www.magentocommerce.com/magento-connect/magehouse-free-ajax-layered-navigation-toolbar-with-price-slider-2-2-0.html http://www.magentocommerce.com/magento-connect/magehouse-free-ajax-layered-navigation-toolbar-with-price-slider-2-2-0.html) [see issue [#127](https://github.com/Strategery-Inc/Magento-InfiniteScroll/issues/127#issuecomment-162681933)]
 
-If you need a skilled Magento developer to help you integrate with any of the extensions above, you can contact us at the following email address: contact (at) strategery (dot) io
+### Need Help?
+If you're looking for a skilled Magento developer to help you integrate with any of the extensions above, you can contact us at the following email address: contact (at) strategery (dot) io
