@@ -1,7 +1,7 @@
 Welcome to the Magento-InfiniteScroll wiki!
 
 ## Common Issues
-* [Extension Conflicts](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Conflicting-Extensions) with 3rd-party extensions
+* [Extension Conflicts](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/3rd-party-Extension-Conflicts) with 3rd-party extensions
 
 * [404 on Admin Page](https://github.com/Strategery-Inc/Magento-InfiniteScroll/issues/12#issuecomment-21700437)
 
