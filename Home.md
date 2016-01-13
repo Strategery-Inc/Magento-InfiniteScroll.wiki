@@ -15,3 +15,8 @@ Welcome to the Magento-InfiniteScroll wiki!
 
 ## Does Your Website Use This Extension?
 Add it to the [[Website List]]!
+
+## FAQ
+
+#### Why is the toolbar and pagination controls hidden when using this extension?
+The reason we hide them is that if you're scrolling down and the next set of products load automatically, it doesn't make sense to keep the pagination and toolbar visible because it will no longer reflect properly the page where the user is at.
