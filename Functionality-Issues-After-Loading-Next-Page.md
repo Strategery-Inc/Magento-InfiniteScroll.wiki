@@ -9,8 +9,8 @@ To do that, you can hook to one of the IAS callback functions. You can find them
 For example:
 ```javascript
 $(document).on('infiniteScrollReady', function(ias) {
+  // hook to the IAS 'rendered' event
   ias.on('rendered', function(items) {
-
     $(items).each(function() {
         $('.tooltip', this).tooltip();
     })
