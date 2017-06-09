@@ -10,12 +10,11 @@ For example:
 ```javascript
 $(document).on('infiniteScrollReady', function(ias) {
   ias.on('rendered', function(items) {
-    var $items = $(items);
 
-    $items.each(function() {
+    $(items).each(function() {
         $('.tooltip', this).tooltip();
-    });
+    })
   })
-});
+})
 
 ```
