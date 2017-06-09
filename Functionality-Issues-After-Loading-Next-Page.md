@@ -8,11 +8,14 @@ To do that, you can hook to one of the IAS callback functions. You can find them
 
 For example:
 ```javascript
-ias.on('rendered', function(items) {
+$(document).on('infiniteScrollReady', function(ias) {
+  ias.on('rendered', function(items) {
     var $items = $(items);
 
     $items.each(function() {
         $('.tooltip', this).tooltip();
     });
-})
+  })
+});
+
 ```
