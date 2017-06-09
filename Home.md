@@ -4,6 +4,9 @@ Welcome to the Magento-InfiniteScroll wiki!
 
 Trouble integrating the extension with your custom theme? We offer a commercial installation service. [Request a quote here](https://pipedrivewebforms.com/form/80d2ad83a4283978732a199e556a7ab51252828).
 
+## Hooking to IAS Events
+See the snippet on [this page](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki).
+
 ## Common Issues
 * [Extension Conflicts](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/3rd-party-Extension-Conflicts) with 3rd-party extensions
 
