@@ -20,6 +20,8 @@ See the snippet on [this page](https://github.com/Strategery-Inc/Magento-Infinit
 
 * [Nothing Happens, Although the "Loading Next Page" Message is Visible](https://github.com/Strategery-Inc/Magento-InfiniteScroll/wiki/Nothing-Happens,-Although-the-%22Loading-Next-Page%22-Message-is-Visible)
 
+* [Duplicate products](https://github.com/Strategery-Inc/Magento-InfiniteScroll/issues/189) when InfiniteScroll enabled.
+
 ## Does Your Website Use This Extension?
 Add it to the [[Website List]]!
 
